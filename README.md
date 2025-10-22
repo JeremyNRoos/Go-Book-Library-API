@@ -43,7 +43,7 @@ BookLibrary/
 1. Clone the repository:
    ```powershell
    git clone <repo-url>
-   cd BookLibrary
+   cd Go-Book-Library-API
    ```
 2. Download dependencies:
    ```powershell
